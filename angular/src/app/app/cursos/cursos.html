@@ -1,0 +1,9 @@
+<p>Lista de cursos do portal <a>{{nomePortal}}</a></p>
+<app-curso-detalhe> </app-curso-detalhe>
+
+<ul>
+  @for (curso of cursos; track curso){  <!-- itera a lista do componente de cursos-->
+    <li>{{curso}}</li>
+  }
+</ul>
+

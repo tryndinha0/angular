@@ -1,0 +1,6 @@
+{
+    "java.project.sourcePaths": [
+        "roleta-games/back/src/main/java/roleta/games",
+        "roleta-games/back/src/main/java/roleta_games"
+    ]
+}

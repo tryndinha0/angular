@@ -1,10 +1,9 @@
 import { Component, signal } from '@angular/core';
-import { DataBindingComponent } from "./data-binding-component/data-binding-component";
-
+import { RouterOutlet } from '@angular/router';
 
 @Component({
   selector: 'app-root',
-  imports: [DataBindingComponent],
+  imports: [],
   templateUrl: './app.html',
   styleUrl: './app.scss'
 })

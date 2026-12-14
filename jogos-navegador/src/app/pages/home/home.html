@@ -1,0 +1,17 @@
+<div class="min-h-screen bg-gradient-to-br from-blue-100 via-indigo-100 to-purple-100 p-6">
+
+  <h1 class="text-2xl font-bold mb-6 text-gray-800 mx0a text-center">
+    🎮 Jogos Diários
+  </h1>
+  <!-- <div class="text-center mb-4">
+  <span class="text-lg font-semibold text-orange-500">
+    🔥 {{ streak }} dias seguidos
+  </span>
+</div> -->
+  <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-4">
+    @for (category of categories; track category.title) {
+      <app-category-card [category]="category" (gameChanged)="updateStreak()"></app-category-card>
+    }
+  </div>
+
+</div>
